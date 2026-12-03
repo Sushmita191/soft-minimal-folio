@@ -123,6 +123,7 @@ export const researchTimeline: ResearchTimelineYear[] = [
       publicationTimelineEntry("Integrating Graph Neural Network", "Journal Manuscript", research[1].bullets[1]),
       publicationTimelineEntry("ContextLNP:", "Research in Progress", research[1].bullets[2]),
       publicationTimelineEntry("Multi-Sensor Fusion for Autonomous", "Book Chapter", research[0].bullets[3]),
+      publicationTimelineEntry("TrackWarp:", "Conference Manuscript Under Review", research[0].bullets[2]),
       {
         title: researchFunding.travel.title,
         category: "Conference Travel Funding",

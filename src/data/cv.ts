@@ -77,6 +77,12 @@ export const publicationGroups: PublicationGroup[] = [
     ],
   },
   {
+    heading: "Conference Manuscripts Under Review",
+    items: [
+      { authors: "S. Rai, M. Prajapati, M. S. Khan, S. Silvestri, and P. Khan", title: "TrackWarp: Tracker-Based Delay Compensation for Infrastructure-Assisted Perception in Autonomous Ground Vehicles", venue: "PerRobotics 2027, IEEE PerCom Workshop.", status: "Submitted; under review.", tags: ["Workshop"], links: [{ label: "Workshop", url: "https://anuragsatpathy.github.io/perrobotics-2027/" }] },
+    ],
+  },
+  {
     heading: "Research in Progress",
     items: [
       { authors: "S. Rai", title: "ContextLNP: Evaluating Formulation and Cell Context for Cross-Publication mRNA Transfection Prediction", venue: "", status: "Research in progress.", tags: [] },
@@ -93,7 +99,7 @@ export const research = [
     bullets: [
       "Developed CoTriBEV, a transformer-based cooperative 3D detector fusing LiDAR, camera, and 4D radar in shared bird’s-eye-view (BEV) space through per-cell cross-agent attention and a zero-initialized residual. Improved vehicle AP@0.5 from 3.25 to 8.80 on V2X-Radar-C; gains concentrated outside the ego camera field of view. Characterized the accuracy–robustness trade-off under pose errors, feature compression, and packet loss through pose-noise-aware training.",
       "Co-developed DRIVE, combining sparse BEV fusion, age-aware attention, and causal bandwidth allocation with virtual-queue deadline control. Reduced deadline-miss rates from 27% (fixed) and 17.5% (greedy) to 6.9–9.8% at 250 ms in CoInfra network replay, with an availability trade-off.",
-      "Designed DopSync, a training-free delay compensation method combining track-history velocity and 4D-radar Doppler via inverse-variance weighting with 14–16 additional bytes per moving object; recovered 88% and 73% of achievable overall AP@0.7 gain at 100 and 300 ms, respectively, with HEAL; evaluated transfer across three fusion architectures at 300 ms and identified radar field-of-view limitations.",
+      "Developed TrackWarp, a training-free delay compensation method using roadside constant-velocity Kalman tracking and per-object BEV feature warping with 14 bytes per moving object. On HEAL, recovered 95% and 87% of achievable overall AP@0.7 gain at 100 and 300 ms, respectively; transferred to two other fusion models without retuning, remained robust to message loss, and added about 7 ms per frame when RSU detections were available.",
       "Authoring a Wiley encyclopedia chapter on sensing modalities, fusion levels and computational topologies, spatial calibration, temporal synchronization, probabilistic state estimation, deep BEV and transformer architectures, robustness, and cooperative perception.",
     ],
   },
