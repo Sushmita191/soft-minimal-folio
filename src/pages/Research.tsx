@@ -1,7 +1,7 @@
 import type React from "react";
 import { ExternalLink } from "lucide-react";
 import PublicationList from "@/components/PublicationList";
-import { researchFunding } from "@/data/cv";
+import { researchFunding, scholarships } from "@/data/cv";
 import {
   mastersThesis,
   primaryResearchAreas,
@@ -88,6 +88,15 @@ const Research = () => {
                   </ul>
                 </div>
               </article>
+
+              {scholarships.map((item) => (
+                <article key={item.title} className="border-l-2 border-accent pl-4 space-y-2">
+                  <h3 className="text-xl font-heading font-semibold text-foreground">{item.title}</h3>
+                  <p className="text-foreground font-medium">{item.amount}</p>
+                  <p className="text-foreground"><span className="font-semibold">Award period:</span> {item.period}.</p>
+                  <p className="text-foreground">{item.detail}</p>
+                </article>
+              ))}
             </div>
           </ResearchSection>
           <ResearchSection title="Year-Wise Research Timeline">

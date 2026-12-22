@@ -166,7 +166,23 @@ export const researchFunding = {
   },
 };
 
+export const scholarships = [
+  {
+    title: "ETSU College of Business and Technology (CBAT) Scholarship",
+    amount: "$1,200",
+    period: "2026–2027",
+    institution: "East Tennessee State University",
+    detail: "Selected from a competitive pool of more than 1,000 applicants in recognition of academic excellence.",
+  },
+];
+
 export const honors = [
+  ...scholarships.map((item) => ({
+    title: `${item.title}, ${item.amount}`,
+    period: item.period,
+    subtitle: item.institution,
+    detail: item.detail,
+  })),
   {
     title: `${researchFunding.ovpr.title}, ${researchFunding.ovpr.amount}`,
     period: researchFunding.ovpr.period,

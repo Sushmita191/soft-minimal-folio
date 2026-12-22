@@ -1,6 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { GraduationCap, MapPin } from "lucide-react";
-import { education } from "@/data/cv";
+import { education, scholarships } from "@/data/cv";
 
 const Education = () => {
   return (
@@ -32,6 +32,11 @@ const Education = () => {
                   {edu.coursework && (
                     <p className="text-foreground mt-2"><span className="font-semibold">Relevant Graduate Coursework:</span> {edu.coursework}</p>
                   )}
+                  {scholarships.filter((item) => item.institution === edu.institution).map((item) => (
+                    <p key={item.title} className="text-foreground mt-2">
+                      <span className="font-semibold">Scholarship:</span> {item.title}, {item.amount} ({item.period}). {item.detail}
+                    </p>
+                  ))}
                 </div>
               ))}
             </CardContent>
